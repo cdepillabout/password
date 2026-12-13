@@ -1,5 +1,12 @@
 # Changelog for `password`
 
+## 3.1.1.1
+
+-   Support `crypton` dependency to include up to `< 2.4`.
+    Fixed test suite not correctly depending on `ram` or `memory` depending
+    on the version of `crypton`.
+-   Allow `base64` up to version `< 2.2`.
+
 ## 3.1.1.0
 
 -   Support `crypton` dependency to include `^>= 1.1.0`.
